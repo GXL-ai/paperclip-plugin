@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "paperclip",
+  "displayName": "Paperclip",
+  "version": "1.0.0",
+  "description": "Search and organize data over millions of full-text papers, trials, FDA documents, and patents.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Find recent papers on base-editing delivery to the liver. List up to 5, each with its title, year, and journal.",
+    "Open PMC8820186 and summarize its main conclusions in a few bullet points.",
+    "In PMC8820186, find passages that mention cardiovascular outcomes."
+  ],
+  "author": {
+    "name": "GXL",
+    "url": "https://gxl.ai"
+  },
+  "homepage": "https://paperclip.gxl.ai",
+  "repository": "https://github.com/GXL-ai/paperclip-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "biomedical",
+    "papers",
+    "pubmed",
+    "clinical-trials",
+    "fda",
+    "patents",
+    "research",
+    "life-sciences"
+  ]
+}

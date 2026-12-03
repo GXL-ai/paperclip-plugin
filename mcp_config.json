@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "paperclip": {
+      "serverUrl": "https://paperclip.gxl.ai/mcp"
+    }
+  }
+}

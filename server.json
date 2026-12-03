@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.gxl/paperclip",
+  "title": "Paperclip by GXL",
+  "description": "Search and organize data over millions of full-text papers, trials, FDA documents, and patents.",
+  "version": "1.0.0",
+  "websiteUrl": "https://paperclip.gxl.ai",
+  "repository": {
+    "url": "https://github.com/GXL-ai/paperclip-plugin",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://gxl.ai/external-images/connector-logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "150x150"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://paperclip.gxl.ai/mcp"
+    }
+  ]
+}
