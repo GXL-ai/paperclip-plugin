@@ -1,0 +1,29 @@
+{
+  "name": "paperclip",
+  "displayName": "Paperclip",
+  "version": "1.0.0",
+  "description": "Search and organize data over millions of full-text papers, trials, FDA documents, and patents.",
+  "author": {
+    "name": "GXL",
+    "email": "support@gxl.ai"
+  },
+  "homepage": "https://paperclip.gxl.ai",
+  "repository": "https://github.com/GXL-ai/paperclip-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "biomedical",
+    "papers",
+    "pubmed",
+    "clinical-trials",
+    "fda",
+    "patents",
+    "research",
+    "life-sciences"
+  ],
+  "logo": "assets/logo.png",
+  "mcpServers": {
+    "paperclip": {
+      "url": "https://paperclip.gxl.ai/mcp"
+    }
+  }
+}
